@@ -1,5 +1,3 @@
-# ETL_ELT_Project
-
 # Data Pipeline Concepts — ETL, ELT, and Modern Data Engineering Patterns
 
 A depth-first companion to this series' hands-on SQL and AWS pipeline
@@ -10,7 +8,7 @@ tool landscape those decisions map to.
 
 Every concept doc ends with an honest framing of when the "obvious"
 answer is actually wrong, and where relevant, points to the exact file
-in this series' other two projects (`sql-portfolio-quickbyte`,
+in this series' other two projects (`fastfooddb_sql`,
 `sales-data-pipeline`) where that concept is implemented for real —
 so nothing here is theory disconnected from working code.
 
@@ -80,12 +78,12 @@ Real output from an actual run:
 | Medallion architecture | `sales-data-pipeline`'s raw → staging → marts layers |
 | Idempotent partition loading | `sales-data-pipeline/docs/runbook.md` backfill procedure |
 | Orchestration dependency-waiting | `sales-data-pipeline/dags/sales_pipeline_dag.py` |
-| The full SQL transformation layer, hands-on | `sql-portfolio-quickbyte` — every window function, CTE, and query pattern referenced conceptually here is implemented and tested there |
+| The full SQL transformation layer, hands-on | `fastfooddb_sql` — every window function, CTE, and query pattern referenced conceptually here is implemented and tested there |
 
 ## Repo structure
 
 ```
-data-pipeline-concepts/
+ETL_ELT_Project/
 ├── docs/                    # the 10 concept deep-dives
 ├── examples/
 │   ├── etl_approach/        # runnable ETL demo
